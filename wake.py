@@ -6,8 +6,7 @@ APPS = [
     "https://customer-review-intelligence-santiagomuru.streamlit.app",
     "https://customer-clv-prediction-santiagomuru.streamlit.app",
     "https://japan-real-estate-santimuru.streamlit.app",
-    "https://telecom-churn-prediction-santiagomuru.streamlit.app",
-    "https://uplift-marketing-incrementality-santiagomuru.streamlit.app",
+    "https://telecom-churn-prediction-santimuru.streamlit.app",
     # GitHub Pages (static, never sleeps; pinged as an uptime check)
     "https://santimuru.github.io/japan-insurance-retention/",
 ]
